@@ -31,7 +31,9 @@ jobs:
       - name: Assemble site
         run: |
           mkdir -p site
-          cp readme.md site/index.md
+          printf '%s\n' '{% raw %}' > site/index.md
+          cat readme.md >> site/index.md
+          printf '%s\n' '{% endraw %}' >> site/index.md
           cp -R target/api site/api
       - name: Setup Pages
         uses: actions/configure-pages@v5
