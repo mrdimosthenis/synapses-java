@@ -24,7 +24,7 @@ import synapses.jvm.NetJ;
  * Fit network to a single observation:
  * <pre>
  * {@code
- * net.fit(0.1, new double[]{0.4, 0.05, 0.2}, new double[]{0.03. 0.8});
+ * net.fit(0.1, new double[]{0.4, 0.05, 0.2}, new double[]{0.03, 0.8});
  * }
  * </pre>
  * <p>
@@ -86,7 +86,7 @@ public class Net {
     }
 
     /**
-     * Cretaes a neural network by parsing its JSON representation.
+     * Creates a neural network by parsing its JSON representation.
      *
      * @param json The JSON representation of a neural network.
      */
@@ -146,8 +146,16 @@ public class Net {
      * @param expectedOutput The expected output of the observation.
      *                       It's size should be equal to the size of the output layer.
      */
+    public void parFit(double learningRate, double[] inputValues, double[] expectedOutput) {
+        contents = contents.parFit(learningRate, inputValues, expectedOutput);
+    }
+
+    /**
+     * @deprecated Use {@link #parFit(double, double[], double[])} instead.
+     */
+    @Deprecated
     public void fitPar(double learningRate, double[] inputValues, double[] expectedOutput) {
-        contents = contents.fitPar(learningRate, inputValues, expectedOutput);
+        parFit(learningRate, inputValues, expectedOutput);
     }
 
     /**

@@ -2,6 +2,8 @@
 
 A **neural networks** library for **Java**!
 
+API documentation: <https://mrdimosthenis.github.io/synapses-java/api/>
+
 ## Basic usage
 
 ### Install synapses-java
