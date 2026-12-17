@@ -13,7 +13,7 @@ API documentation: <https://mrdimosthenis.github.io/synapses-java/api/>
 <dependency>
     <groupId>com.github.mrdimosthenis</groupId>
     <artifactId>synapses-java</artifactId>
-    <version>1.0.0</version>
+    <version>1.1.0-RC1</version>
 </dependency>
 ```
 
