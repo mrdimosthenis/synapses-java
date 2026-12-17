@@ -12,7 +12,7 @@ package com.github.mrdimosthenis.synapses;
  * <dependency>
  *     <groupId>com.github.mrdimosthenis</groupId>
  *     <artifactId>synapses-java</artifactId>
- *     <version>1.1.0-RC1</version>
+ *     <version>1.1.0</version>
  * </dependency>
  * }
  * </pre>
