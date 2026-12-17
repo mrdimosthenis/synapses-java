@@ -117,6 +117,15 @@ public class Net {
         return contents.parPredict(inputValues);
     }
 
+    /**
+     * Calculates the errors of the neural network for the provided observation.
+     *
+     * @param inputValues    The values of the features. Their size should be equal to the size of the input layer.
+     * @param expectedOutput The expected output of the observation.
+     *                       It's size should be equal to the size of the output layer.
+     * @param inParallel     Whether to perform the calculation in parallel.
+     * @return The errors of the neural network.
+     */
     public double[] errors(double[] inputValues, double[] expectedOutput, boolean inParallel) {
         return contents.errors(inputValues, expectedOutput, inParallel);
     }
@@ -152,6 +161,11 @@ public class Net {
 
     /**
      * @deprecated Use {@link #parFit(double, double[], double[])} instead.
+     *
+     * @param learningRate   A number that controls how much the weights are adjusted to the observation.
+     * @param inputValues    The feature values of the observation.
+     * @param expectedOutput The expected output of the observation.
+     *                       It's size should be equal to the size of the output layer.
      */
     @Deprecated
     public void fitPar(double learningRate, double[] inputValues, double[] expectedOutput) {

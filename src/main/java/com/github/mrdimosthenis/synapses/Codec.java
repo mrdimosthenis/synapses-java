@@ -41,7 +41,6 @@ import synapses.jvm.CodecJ;
  * }
  * </pre>
  * <p>
- * <p>
  * Decode a data point:
  * <pre>
  * {@code
@@ -49,14 +48,12 @@ import synapses.jvm.CodecJ;
  * }
  * </pre>
  * <p>
- * <p>
  * Get the JSON representation of the codec:
  * <pre>
  * {@code
  * codec.json();
  * }
  * </pre>
- * <p>
  */
 public class Codec {
 

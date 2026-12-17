@@ -17,6 +17,12 @@ public class Attribute {
      */
     public final boolean flag;
 
+    /**
+     * Creates an attribute.
+     *
+     * @param name The name of the attribute.
+     * @param flag The flag that defines whether it is discrete or not.
+     */
     public Attribute(String name, boolean flag) {
         this.name = name;
         this.flag = flag;

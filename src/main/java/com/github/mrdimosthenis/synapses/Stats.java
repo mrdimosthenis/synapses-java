@@ -37,6 +37,12 @@ import synapses.jvm.StatsJ;
 public class Stats {
 
     /**
+     * Creates a new Stats instance.
+     */
+    public Stats() {
+    }
+
+    /**
      * Root Mean Square Error.
      * <p>
      * RMSE is the standard deviation of the prediction errors.

@@ -3,7 +3,6 @@ package com.github.mrdimosthenis.synapses;
 /**
  * <strong>Synapses-java</strong> is a <strong>neural networks</strong> library for <strong>Java</strong>!
  * <h2>Basic usage</h2>
- * <p>
  * <h3>Install synapses-java</h3>
  *
  * <pre>
@@ -16,7 +15,6 @@ package com.github.mrdimosthenis.synapses;
  * </dependency>
  * }
  * </pre>
- * <p>
  * <h3>Import the <code>Net</code> class</h3>
  *
  * <pre>
@@ -24,7 +22,6 @@ package com.github.mrdimosthenis.synapses;
  * import com.github.mrdimosthenis.synapses.Net;
  * }
  * </pre>
- * <p>
  * <h3>Create a random neural network by providing its layer sizes</h3>
  *
  * <pre>
@@ -32,13 +29,11 @@ package com.github.mrdimosthenis.synapses;
  * Net randNet = new Net(new int[]{2, 3, 1});
  * }
  * </pre>
- * <p>
  * <ul>
  * <li>Input layer: the first layer of the network has 2 nodes.</li>
  * <li>Hidden layer: the second layer has 3 neurons.</li>
  * <li>Output layer: the third layer has 1 neuron.</li>
  * </ul>
- * <p>
  * <h3>Get the json of the random neural network</h3>
  *
  * <pre>
@@ -52,7 +47,6 @@ package com.github.mrdimosthenis.synapses;
  * // """
  * }
  * </pre>
- * <p>
  * <h3>Create a neural network by providing its json</h3>
  *
  * <pre>
@@ -67,7 +61,6 @@ package com.github.mrdimosthenis.synapses;
  * );
  * }
  * </pre>
- * <p>
  * <h3>Make a prediction</h3>
  *
  * <pre>
@@ -76,7 +69,6 @@ package com.github.mrdimosthenis.synapses;
  * // [0.49131100324012494]
  * }
  * </pre>
- * <p>
  * <h3>Train a neural network</h3>
  *
  * <pre>
@@ -88,9 +80,7 @@ package com.github.mrdimosthenis.synapses;
  * The <code>fit</code> method adjusts the weights of the neural network to a single observation.
  * <p>
  * In practice, for a neural network to be fully trained, it should be fitted with multiple observations.
- * <p>
  * <h2>Advanced usage</h2>
- * <p>
  * <h3>Import the rest of the classes</h3>
  *
  * <pre>
@@ -101,7 +91,6 @@ package com.github.mrdimosthenis.synapses;
  * import com.github.mrdimosthenis.synapses.Stats;
  * }
  * </pre>
- * <p>
  * <h3>Boost the performance</h3>
  * <p>
  * Every function is efficient because its implementation is based on lazy list
@@ -110,7 +99,6 @@ package com.github.mrdimosthenis.synapses;
  * For a neural network that has huge layers, the performance can be further improved
  * by using the parallel counterparts of <code>predict</code> and <code>fit</code>
  * (<code>parPredict</code> and <code>parFit</code>).
- * <p>
  * <h3>Create a neural network for testing</h3>
  *
  * <pre>
@@ -121,7 +109,6 @@ package com.github.mrdimosthenis.synapses;
  * <p>
  * We can provide a <code>seed</code> to create a non-random neural network.
  * This way, we can use it for testing.
- * <p>
  * <h3>Define the activation functions and the weights</h3>
  *
  * <pre>
@@ -140,7 +127,6 @@ package com.github.mrdimosthenis.synapses;
  * Net customNet = new Net(new int[]{4, 6, 8, 5, 3}, activationF, weightInitF);
  * }
  * </pre>
- * <p>
  * <ul>
  * <li>The <code>activationF</code> function accepts the index of a layer and returns an activation function for its neurons.</li>
  * <li>The <code>weightInitF</code> function accepts the index of a layer and returns a weight for the synapses of its neurons.</li>
@@ -148,7 +134,6 @@ package com.github.mrdimosthenis.synapses;
  * <p>
  * If we don't provide these functions, the activation function of all neurons is sigmoid,
  * and the weight distribution of the synapses is normal between -1.0 and 1.0.
- * <p>
  * <h3>Draw a neural network</h3>
  *
  * <pre>
@@ -160,7 +145,6 @@ package com.github.mrdimosthenis.synapses;
  * With its svg drawing, we can see what a neural network looks like.
  * The color of each neuron depends on its activation function
  * while the transparency of the synapses depends on their weight.
- * <p>
  * <h3>Measure the difference between the expected and predicted values</h3>
  *
  * <pre>
@@ -176,7 +160,6 @@ package com.github.mrdimosthenis.synapses;
  * );
  * }
  * </pre>
- * <p>
  * <ul>
  * <li>
  * Root-mean-square error
@@ -199,9 +182,7 @@ package com.github.mrdimosthenis.synapses;
  * </pre>
  * </li>
  * </ul>
- * <p>
  * <h3>Create a <code>Codec</code> by providing the attributes and the data points</h3>
- * <p>
  * <ul>
  * <li>One hot encoding is a process that turns discrete attributes into a list of 0.0 and 1.0.</li>
  * <li>Minmax normalization scales continuous attributes into values between 0.0 and 1.0.</li>
@@ -250,12 +231,10 @@ package com.github.mrdimosthenis.synapses;
  * Codec codec = new Codec(attributes, dataset);
  * }
  * </pre>
- * <p>
  * <ul>
  * <li>The first parameter is a list of pairs that define the name and the type (discrete or not) of each attribute.</li>
  * <li>The second parameter is an iterator that contains the data points.</li>
  * </ul>
- * <p>
  * <h3>Get the json of the codec</h3>
  *
  * <pre>
@@ -275,7 +254,6 @@ package com.github.mrdimosthenis.synapses;
  * // ]"""
  * }
  * </pre>
- * <p>
  * <h3>Create a codec by providing its json</h3>
  *
  * <pre>
@@ -283,7 +261,6 @@ package com.github.mrdimosthenis.synapses;
  * new Codec(codecJson);
  * }
  * </pre>
- * <p>
  * <h3>Encode a data point</h3>
  *
  * <pre>
@@ -292,7 +269,6 @@ package com.github.mrdimosthenis.synapses;
  * // [0.0, 0.0, 0.0, 1.0, 0.0, 0.0, 1.0]
  * }
  * </pre>
- * <p>
  * <h3>Decode a data point</h3>
  *
  * <pre>
@@ -303,4 +279,10 @@ package com.github.mrdimosthenis.synapses;
  * </pre>
  */
 public class Documentation {
+
+    /**
+     * Creates a new Documentation instance.
+     */
+    public Documentation() {
+    }
 }

@@ -1,6 +1,7 @@
 inThisBuild(List(
   organization := "com.github.mrdimosthenis",
   homepage := Some(url("https://github.com/mrdimosthenis/Synapses")),
+  versionScheme := Some("early-semver"),
   licenses := List("MIT" -> url("https://opensource.org/licenses/MIT")),
   developers := List(
     Developer(
